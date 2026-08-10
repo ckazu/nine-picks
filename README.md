@@ -6,6 +6,7 @@
 
 - [要件定義書](docs/requirements.md)
 - [実装提案書](docs/implementation-proposal.md)
+- [My9 提案・Cloudflare 構成 検討メモ](docs/proposal-review.md)
 
 ## Status
 
