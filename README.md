@@ -10,4 +10,4 @@
 
 ## Status
 
-要件定義中です。現時点では実装コードを含みません。
+要件定義書 v0.2 で MVP スコープとシステム構成(Cloudflare Developer Platform / PoC)を確定しました。現時点では実装コードを含みません。
