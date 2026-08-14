@@ -6,7 +6,7 @@
 | 作成日 | 2026-08-14 |
 | ステータス | 設計提案 |
 | 前提 | 2026-08 時点の Cloudflare Developer Platform をフル活用する |
-| 参照 | [統合検討メモ](platform-integration-review.md) / [要件定義書 v0.2](../docs/requirements.md) / [実装提案書 v0.2](../docs/implementation-proposal.md) |
+| 参照 | [統合検討メモ](platform-integration-review.md) / [要件定義書 v0.2](requirements.md) / [実装提案書 v0.2](implementation-proposal.md) |
 
 ## 0. D-2 の再定義
 
